@@ -204,20 +204,6 @@ Maintains a CSV-based record of previous message predictions.
 
 ---
 
-## 🔮 Future Improvements
-
-- [ ] Email integration for real-time email classification.
-- [ ] Advanced NLP preprocessing.
-- [ ] Deep learning-based spam classification.
-- [ ] Phishing URL detection.
-- [ ] Email attachment analysis.
-- [ ] Model retraining with updated datasets.
-- [ ] Export prediction reports.
-- [ ] Enhanced classification analytics.
-- [ ] Improved desktop interface and visualization.
-
----
-
 👨‍💻 Developer
 
 <p align="center">
