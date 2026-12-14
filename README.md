@@ -1,13 +1,18 @@
+<div align="center">
 # 📧 EMAIL SPAM DETECTION SYSTEM
-          
+
 ### Intelligent Message Classification Using Machine Learning
 
 
-<p align="center">   A Python-based desktop application that intelligently classifies email and SMS messages as Spam or Not Spam (Ham) using Natural Language Processing and Machine Learning. </p>
 
-<p align="center">   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />   <img src="https://img.shields.io/badge/Machine%20Learning-scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />   <img src="https://img.shields.io/badge/GUI-Tkinter-2C5F2D?style=for-the-badge" />   <img src="https://img.shields.io/badge/Image%20Processing-Pillow-8A2BE2?style=for-the-badge" /> </p>
+A Python-based desktop application that intelligently classifies email and SMS messages as Spam or Not Spam (Ham) using Natural Language Processing and Machine Learning.
 
-<p align="center">   <img src="https://img.shields.io/badge/Algorithm-Multinomial%20Naive%20Bayes-orange?style=flat-square" />   <img src="https://img.shields.io/badge/NLP-TF--IDF-blue?style=flat-square" />   <img src="https://img.shields.io/badge/Platform-Windows-lightgrey?style=flat-square" />   <img src="https://img.shields.io/badge/Interface-Desktop-success?style=flat-square" /> </p>
+<img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />   <img src="https://img.shields.io/badge/Machine%20Learning-scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />   <img src="https://img.shields.io/badge/GUI-Tkinter-2C5F2D?style=for-the-badge" />   <img src="https://img.shields.io/badge/Image%20Processing-Pillow-8A2BE2?style=for-the-badge" /> 
+
+<img src="https://img.shields.io/badge/Algorithm-Multinomial%20Naive%20Bayes-orange?style=flat-square" />   <img src="https://img.shields.io/badge/NLP-TF--IDF-blue?style=flat-square" />   <img src="https://img.shields.io/badge/Platform-Windows-lightgrey?style=flat-square" />   <img src="https://img.shields.io/badge/Interface-Desktop-success?style=flat-square" />
+
+
+</div>
 
 ---
 
