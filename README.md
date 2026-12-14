@@ -1,5 +1,5 @@
 <div align="center">
-# 📧 EMAIL SPAM DETECTION SYSTEM
+📧 EMAIL SPAM DETECTION SYSTEM
 
 ### Intelligent Message Classification Using Machine Learning
 
