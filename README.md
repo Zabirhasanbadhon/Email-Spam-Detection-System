@@ -1,7 +1,7 @@
-<p align="center">
 # 📧 EMAIL SPAM DETECTION SYSTEM
+          
 ### Intelligent Message Classification Using Machine Learning
-</p>
+
 
 <p align="center">   A Python-based desktop application that intelligently classifies email and SMS messages as Spam or Not Spam (Ham) using Natural Language Processing and Machine Learning. </p>
 
